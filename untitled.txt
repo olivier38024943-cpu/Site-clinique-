@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clinique Médicale La Paix d'Adjouffou - Soins médicaux complets 24h/24 à Port-Bouët, Abidjan. Consultations, urgences, analyses. 📞 27 21 58 07 18">
+    <title>Clinique Médicale La Paix d'Adjouffou | Abidjan - Soins 24h/24</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #6B4EE6;
+            --secondary-color: #E64E4E;
+            --accent-color: #4EC6E6;
+            --text-dark: #2C3E50;
+            --text-light: #7F8C8D;
+            --bg-light: #F8F9FA;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo img {
+            height: 70px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-text h1 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .btn-urgence {
+            background: var(--secondary-color);
+            color: var(--white) !important;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-color);
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 90px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: var(--white);
+            padding: 5rem 5%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.1)"/></svg>');
+            background-size: 100px 100px;
+            opacity: 0.1;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Section Commune */
+        section {
+            padding: 5rem 5%;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Présentation */
+        .presentation {
+            background: var(--bg-light);
+        }
+
+        .presentation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-category {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .service-category h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .service-list li:last-child {
+            border-bottom: none;
+        }
+
+        .service-list li::before {
+            content: '✓';
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Équipe */
+        .team {
+            background: var(--bg-light);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .team-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .team-info {
+            padding: 2rem;
+        }
+
+        .team-info h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-info .role {
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-info p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        /* Partenaires */
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .partner-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .partner-card:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        /* Contact */
+        .contact {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: var(--white);
+        }
+
+        .contact .section-title h2,
+        .contact .section-title p {
+            color: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .contact-detail {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Formulaire */
+        .contact-form {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 3rem 5% 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            line-height: 2;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #34495e;
+            color: #95a5a6;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+
+            .hero {
+                margin-top: 70px;
+                padding: 3rem 5%;
+            }
+
+            section {
+                padding: 3rem 5%;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-content h2 {
+                font-size: 1.75rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .services-grid,
+            .team-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Bandeau Urgence */
+        .urgence-banner {
+            background: var(--secondary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 0.75rem;
+            font-weight: 600;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+        }
+
+        .urgence-banner a {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+        body {
+            padding-bottom: 60px;
+        }
+
+        /* Style pour les numéros de téléphone */
+        .phone-number {
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        .phone-number-fixed {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <!-- REMPLACER PAR VOTRE LOGO (Image 0) -->
+                <img src="logo-clinique.png" alt="Logo Clinique Médicale La Paix d'Adjouffou" id="logo-img">
+                <div class="logo-text">
+                    <h1>Clinique La Paix</h1>
+                    <p>d'Adjouffou</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#equipe">Équipe</a></li>
+                <li><a href="#partenaires">Partenaires</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+2252721580718" class="btn-urgence">🚨 Urgence: 27 21 58 07 18</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h2>Bienvenue à la Clinique Médicale La Paix d'Adjouffou</h2>
+                <p>Votre santé, notre priorité - Des soins médicaux complets et accessibles 24h/24 et 7j/7 à Port-Bouët, Abidjan</p>
+                <div class="hero-buttons">
+                    <a href="tel:+2252721580718" class="btn btn-primary">
+                        📞 Urgence : 27 21 58 07 18
+                    </a>
+                    <a href="tel:+2250505539368" class="btn btn-secondary">
+                        📱 Mobile : 05 05 53 93 68
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        📅 Prendre Rendez-vous
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- REMPLACER PAR PHOTO FAÇADE (Image 1) -->
+                <img src="facade-clinique.jpg" alt="Façade de la Clinique Médicale La Paix d'Adjouffou" id="facade-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Présentation -->
+    <section class="presentation" id="apropos">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Un Centre Médical d'Excellence à Votre Service</h2>
+                <p>Située au cœur de Port-Bouët, au carrefour Abraham GonZague, la Clinique Médicale La Paix d'Adjouffou est un établissement de santé de référence offrant une prise en charge médicale complète et professionnelle.</p>
+            </div>
+            <div class="presentation-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🕐</div>
+                    <h3>Disponibilité 24h/24</h3>
+                    <p>Service d'urgence et de soins disponible 7 jours sur 7, 24 heures sur 24</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">👨‍️</div>
+                    <h3>Équipe Qualifiée</h3>
+                    <p>Professionnels de santé expérimentés et dévoués à votre bien-être</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🏥</div>
+                    <h3>Équipements Modernes</h3>
+                    <p>Infrastructure médicale de pointe pour des soins de qualité</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Partenaires Assurances</h3>
+                    <p>Large réseau de partenaires pour faciliter votre accès aux soins</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Nos Services Médicaux Complets</h2>
+                <p>La Clinique Médicale La Paix d'Adjouffou vous offre une gamme complète de services médicaux pour prendre en charge tous vos besoins de santé.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-category fade-in">
+                    <h3>🩺 Consultations Spécialisées</h3>
+                    <ul class="service-list">
+                        <li>Cardiologie</li>
+                        <li>Diabétologie</li>
+                        <li>Dermatologie</li>
+                        <li>Urologie</li>
+                        <li>Pneumologie</li>
+                        <li>Gastro-entérologie</li>
+                        <li>Ophtalmologie</li>
+                        <li>Pédiatrie</li>
+                        <li>Gynécologie-Obstétrique</li>
+                        <li>Médecine Générale</li>
+                        <li>Chirurgie</li>
+                        <li>Kinésithérapie</li>
+                        <li>Traumatologie</li>
+                        <li>Stomatologie</li>
+                    </ul>
+                </div>
+                <div class="service-category fade-in">
+                    <h3>🔬 Examens et Diagnostics</h3>
+                    <ul class="service-list">
+                        <li>Échographie</li>
+                        <li>Échodoppler</li>
+                        <li>ECG (Électrocardiogramme)</li>
+                        <li>Holter Tensionnel</li>
+                        <li>Holter ECG</li>
+                        <li>Analyses Biologiques</li>
+                    </ul>
+                </div>
+                <div class="service-category fade-in">
+                    <h3>🏥 Services Hospitaliers</h3>
+                    <ul class="service-list">
+                        <li>Hospitalisation</li>
+                        <li>Bloc Opératoire</li>
+                        <li>Couveuses</li>
+                        <li>Soins Infirmiers</li>
+                        <li>Mise en Observation</li>
+                        <li>Accouchements</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe -->
+    <section class="team" id="equipe">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Notre Équipe Médicale Dédiée</h2>
+                <p>Notre force réside dans notre équipe pluridisciplinaire de professionnels de santé hautement qualifiés.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card fade-in">
+                    <!-- REMPLACER PAR PHOTO MÉDECIN (Image 2) -->
+                    <img src="medecin-bureau.jpg" alt="Dr BAKOUAN WAKABOU - Directeur Général" id="medecin-img">
+                    <div class="team-info">
+                        <h3>Dr BAKOUAN WAKABOU</h3>
+                        <p class="role">Directeur Général</p>
+                        <p>Sous sa direction, la clinique s'est dotée d'infrastructures modernes et d'une équipe compétente pour répondre à tous vos besoins de santé.</p>
+                        <div class="contact-info">
+                            <span>📧 Bakouanwakabou@gmail.com</span>
+                            <span>📞 +225 07 07 99 21 32</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card fade-in">
+                    <!-- REMPLACER PAR PHOTO LABORATOIRE (Image 3) -->
+                    <img src="laboratoire.jpg" alt="Notre laboratoire d'analyses biologiques" id="labo-img">
+                    <div class="team-info">
+                        <h3>Laboratoire d'Analyses</h3>
+                        <p class="role">Analyses Biologiques</p>
+                        <p>Notre laboratoire d'analyses biologiques équipé des dernières technologies pour des résultats fiables et rapides.</p>
+                        <div class="contact-info">
+                            <span>🏥 Analyses disponibles 24h/24</span>
+                            <span>⚡ Résultats rapides</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partenaires -->
+    <section class="partenaires" id="partenaires">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Nos Partenaires Assurances</h2>
+                <p>La Clinique Médicale La Paix d'Adjouffou collabore avec les principales compagnies d'assurance et mutuelles de santé.</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-card">ASCOMA</div>
+                <div class="partner-card">WILLIS TOWER</div>
+                <div class="partner-card">MCI</div>
+                <div class="partner-card">OLEA</div>
+                <div class="partner-card">SOGEMAD</div>
+                <div class="partner-card">VITALIS</div>
+                <div class="partner-card">NOVELIA</div>
+                <div class="partner-card">CHORUS</div>
+                <div class="partner-card">ODYSSEE</div>
+                <div class="partner-card">ANKARA</div>
+                <div class="partner-card">AXA</div>
+                <div class="partner-card">NSIA</div>
+                <div class="partner-card">CACOMIAF</div>
+                <div class="partner-card">GGA</div>
+                <div class="partner-card">VIGASSISTANCE</div>
+                <div class="partner-card">ASSURSA</div>
+                <div class="partner-card">NISSI</div>
+                <div class="partner-card">CIMEF</div>
+                <div class="partner-card">GROUPE SIAM</div>
+                <div class="partner-card">DIRECT ASSURANCE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Contactez-Nous</h2>
+                <p>Nous sommes à votre disposition 24h/24 et 7j/7 pour répondre à vos besoins médicaux</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card fade-in">
+                    <h3>📍 Nos Coordonnées</h3>
+                    <div class="contact-detail">
+                        <span class="contact-icon">🏥</span>
+                        <div>
+                            <strong>Adresse</strong>
+                            Port-Bouët, GonZague<br>
+                            Carrefour Abraham, à 50 mètres<br>
+                            Abidjan 01, Côte d'Ivoire
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Téléphones</strong>
+                            <span class="phone-number-fixed">📠 Fixe : 27 21 58 07 18</span><br>
+                            <span class="phone-number">📱 Mobile : 05 05 53 93 68</span><br>
+                            <span class="phone-number">📱 DG : 07 07 99 21 32</span><br>
+                            <span style="color: var(--secondary-color); font-weight: 600;">🚨 Urgences : Disponible 24h/24</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Emails</strong>
+                            Clinique: Centremedicallapaix@yahoo.fr<br>
+                            Direction: Bakouanwakabou@gmail.com
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>Horaires d'Ouverture</strong>
+                            Ouvert 24h/24 et 7j/7<br>
+                            Urgences: Permanentes<br>
+                            Consultations: Sur rendez-vous
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form fade-in">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);">📩 Envoyez-nous un Message</h3>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="nom">Nom complet *</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone">
+                        </div>
+                        <div class="form-group">
+                            <label for="sujet">Sujet *</label>
+                            <input type="text" id="sujet" name="sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>Clinique La Paix d'Adjouffou</h3>
+                <p>Votre partenaire santé de confiance à Abidjan. Soins médicaux complets et professionnels 24h/24 et 7j/7.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">t</a>
+                    <a href="#" title="WhatsApp">w</a>
+                    <a href="#" title="Instagram">i</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <p><a href="#accueil">Accueil</a></p>
+                <p><a href="#apropos">À Propos</a></p>
+                <p><a href="#services">Nos Services</a></p>
+                <p><a href="#partenaires">Nos Partenaires</a></p>
+                <p><a href="#contact">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Nos Services</h3>
+                <p><a href="#services">Consultations</a></p>
+                <p><a href="#services">Urgences 24h/24</a></p>
+                <p><a href="#services">Analyses Biologiques</a></p>
+                <p><a href="#services">Maternité</a></p>
+                <p><a href="#services">Chirurgie</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📍 Port-Bouët GonZague<br>Carrefour Abraham</p>
+                <p class="phone-number-fixed">📠 Fixe: 27 21 58 07 18</p>
+                <p class="phone-number">📱 Mobile: 05 05 53 93 68</p>
+                <p>📧 Centremedicallapaix@yahoo.fr</p>
+                <p>🕐 Ouvert 24h/24 - 7j/7</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Clinique Médicale La Paix d'Adjouffou - Tous droits réservés | Directeur: Dr BAKOUAN WAKABOU</p>
+        </div>
+    </footer>
+
+    <!-- Bandeau Urgence Fixe -->
+    <div class="urgence-banner">
+        🚨 URGENCE MÉDICALE ? Appelez-nous maintenant : <a href="tel:+2252721580718">27 21 58 07 18</a> - Disponible 24h/24
+    </div>
+
+    <script>
+        // Menu Mobile
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '100%';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.background = 'var(--white)';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.padding = '1rem';
+            navLinks.style.boxShadow = 'var(--shadow)';
+        }
+
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Gestion du formulaire
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const formData = {
+                nom: document.getElementById('nom').value,
+                email: document.getElementById('email').value,
+                telephone: document.getElementById('telephone').value,
+                sujet: document.getElementById('sujet').value,
+                message: document.getElementById('message').value
+            };
+
+            // Simulation d'envoi (à remplacer par un vrai backend)
+            alert('Merci pour votre message ! Nous vous contacterons bientôt.\n\nPour une urgence, appelez directement le 27 21 58 07 18');
+            
+            // Réinitialiser le formulaire
+            document.getElementById('contactForm').reset();
+            
+            // Ici vous pouvez ajouter l'envoi réel vers un serveur ou EmailJS
+            console.log('Données du formulaire:', formData);
+        }
+
+        // Changement de style du header au scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+            } else {
+                header.style.boxShadow = 'var(--shadow)';
+            }
+        });
+
+        // Message de bienvenue dans la console
+        console.log('%c🏥 Clinique Médicale La Paix d\'Adjouffou', 'color: #6B4EE6; font-size: 20px; font-weight: bold;');
+        console.log('%cVotre santé, notre priorité - 24h/24 et 7j/7', 'color: #4EC6E6; font-size: 14px;');
+        console.log('%c📞 Urgence: 27 21 58 07 18', 'color: #E64E4E; font-size: 16px; font-weight: bold;');
+    </script>
+
+</body>
+</html>
